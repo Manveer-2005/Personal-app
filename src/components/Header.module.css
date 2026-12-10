@@ -1,4 +1,89 @@
-.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 1rem 5%; background: #003366; color: #fff; border-bottom: 6px solid #f2a900; }
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
-.nav a, .nav a:visited { color: #fff; }
-.nav a:hover, .nav a:global(.active) { color: #f2a900; }
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(0, 42, 84, 0.94);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  border-bottom: 3px solid #f2a900;
+  box-shadow: 0 6px 20px rgba(0, 20, 45, 0.16);
+}
+
+.inner {
+  max-width: 66rem;
+  margin: 0 auto;
+  padding: 0.85rem 5%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #ffffff !important;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+
+.monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: #f2a900;
+  color: #003366;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav a,
+.nav a:visited {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav a:global(.active) {
+  background: rgba(242, 169, 0, 0.18);
+  color: #ffca4d;
+}
+
+.themeBtn {
+  margin-left: 0.35rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1.5px solid #f2a900;
+  background: transparent;
+  color: #ffca4d;
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: all 0.2s ease;
+}
+
+.themeBtn:hover {
+  background: #f2a900;
+  color: #003366;
+}

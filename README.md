@@ -1,8 +1,9 @@
 # Personal Profile (React)
 1. Edit `src/data.js` with your details and photos.
 2. `npm install`, then `npm run dev` to preview.
-3. `npm run deploy` publishes to GitHub Pages (Settings > Pages > branch gh-pages).
+3. Push to `main` or `_customize_my_website` to deploy automatically via GitHub Actions.
 
 ## Credits
-React, React Router, Vite, Sass, gh-pages. Code written with help from Claude (Anthropic).
-Add every photo, icon and tutorial you use.
+- React 18, React Router v6, Vite, Sass, gh-pages
+- Typography: Plus Jakarta Sans & JetBrains Mono (Google Fonts)
+- AI Code Assistance: Claude (Anthropic) & Gemini (Google)

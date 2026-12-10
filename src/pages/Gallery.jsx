@@ -10,22 +10,42 @@ export default function Gallery() {
   const close = useCallback(() => setSelected(null), []);
 
   return (
-    <>
-      <h1>Gallery</h1>
-      <div className="filters">
-        {['All', 'School', 'Hobby'].map((tag) => (
-          <button type="button" key={tag} aria-pressed={filter === tag}
-            onClick={() => startTransition(() => setFilter(tag))}>{tag}</button>
-        ))}
+    <div className="page-enter">
+      <div className="section-head">
+        <div>
+          <span className="eyebrow">Visual Snapshot</span>
+          <h1>Gallery</h1>
+        </div>
+        <div className="filters" role="group" aria-label="Filter photos">
+          {['All', 'School', 'Hobby'].map((tag) => (
+            <button
+              type="button"
+              key={tag}
+              aria-pressed={filter === tag}
+              onClick={() => startTransition(() => setFilter(tag))}
+            >
+              {tag}
+            </button>
+          ))}
+        </div>
       </div>
-      <div className="grid" aria-busy={isPending}>
+
+      <div className="grid gallery-grid" aria-busy={isPending}>
         {shown.map((p) => (
-          <button type="button" className="photo" key={p.id} onClick={() => setSelected(p)}>
-            <img src={p.src} alt={p.title} />
+          <button type="button" className="photo-card" key={p.id} onClick={() => setSelected(p)}>
+            <div className="photo-thumb">
+              <img src={p.src} alt={p.title} />
+              <span className="photo-badge">{p.tag}</span>
+            </div>
+            <div className="photo-meta">
+              <strong>{p.title}</strong>
+              {p.caption && <span>{p.caption}</span>}
+            </div>
           </button>
         ))}
       </div>
+
       {selected && <Modal photo={selected} onClose={close} />}
-    </>
+    </div>
   );
 }

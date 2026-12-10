@@ -1,7 +1,43 @@
 $blue: #003366;
 $gold: #f2a900;
+
 :root {
-  --bg: #f5f8fc; --text: #14233a; --card: #ffffff; --link: #{$blue}; --visited: #53307a; --accent: #{$gold};
-  &[data-theme='dark'] { --bg: #0d1a2b; --text: #eaf1fa; --card: #172a43; --link: #ffca4d; --visited: #d7b8ff; }
+  --bg: #f3f6fb;
+  --bg-accent: radial-gradient(circle at 12% 0%, rgba(242, 169, 0, 0.12), transparent 38%),
+               radial-gradient(circle at 90% 10%, rgba(0, 51, 102, 0.08), transparent 42%);
+  --text: #112036;
+  --muted: #51627a;
+  --card: #ffffff;
+  --card-border: rgba(0, 51, 102, 0.1);
+  --shadow: 0 10px 28px rgba(13, 30, 58, 0.07);
+  --shadow-hover: 0 16px 36px rgba(13, 30, 58, 0.13);
+  --link: #{$blue};
+  --visited: #4d2c7a;
+  --accent: #{$gold};
+  --navy: #{$blue};
+
+  &[data-theme='dark'] {
+    --bg: #091322;
+    --bg-accent: radial-gradient(circle at 15% 0%, rgba(242, 169, 0, 0.11), transparent 42%),
+                 radial-gradient(circle at 88% 12%, rgba(29, 92, 143, 0.18), transparent 45%);
+    --text: #edf3fc;
+    --muted: #9eb0c9;
+    --card: #112138;
+    --card-border: rgba(255, 255, 255, 0.09);
+    --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.5);
+    --link: #ffca4d;
+    --visited: #d7b8ff;
+  }
 }
-.badge { display: inline-block; padding: 0.1rem 0.5rem; background: $gold; color: $blue; font-weight: 700; }
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(242, 169, 0, 0.18);
+  color: var(--text);
+  border: 1px solid $gold;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
