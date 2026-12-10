@@ -1,0 +1,7 @@
+$blue: #003366;
+$gold: #f2a900;
+:root {
+  --bg: #f5f8fc; --text: #14233a; --card: #ffffff; --link: #{$blue}; --visited: #53307a; --accent: #{$gold};
+  &[data-theme='dark'] { --bg: #0d1a2b; --text: #eaf1fa; --card: #172a43; --link: #ffca4d; --visited: #d7b8ff; }
+}
+.badge { display: inline-block; padding: 0.1rem 0.5rem; background: $gold; color: $blue; font-weight: 700; }
